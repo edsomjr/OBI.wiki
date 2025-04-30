@@ -1,1 +1,1 @@
-Welcome to the OBI wiki!
+Os editoriais para os problemas da OBI contém uma explicação geral sobre as possíveis soluções e comentários sobre a complexidade assintótica. Também são apresentadas soluções em C, C++, Python e Java.
