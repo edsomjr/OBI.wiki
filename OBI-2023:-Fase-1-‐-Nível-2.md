@@ -376,6 +376,8 @@ public class Main {
 ```
 </details>
 
+## Vende-se
+
 O problema consiste em determinar a distância máxima entre os prédios remanescentes, após a exclusão de $K$ deles. Há 
 
 $$
